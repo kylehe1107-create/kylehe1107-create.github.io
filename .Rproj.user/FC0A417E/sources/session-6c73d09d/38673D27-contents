@@ -1,0 +1,157 @@
+---
+title: ""
+---
+
+<style>
+  h2 {
+    border-left: 5px solid #0066cc; 
+    padding-left: 12px;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  /* Content Pill with Hover Animation */
+  .content-pill {
+    background-color: #f8fbfc; 
+    border-radius: 20px; 
+    padding: 20px 25px 32px 25px; 
+    border: 1px solid #e6eef4; 
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 12px;
+    position: relative;
+  }
+  
+  .content-pill::after {
+    content: "";
+    position: absolute;
+    left: 25px;
+    right: 25px;
+    bottom: 12px;
+    height: 4px;
+    background-color: #0066cc;
+    border-radius: 999px;
+  }
+  
+  .content-pill:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 102, 204, 0.1);
+  }
+  
+  /* Skill Pill with Hover Animation */
+  .skill-pill {
+    display: inline-block;
+    background-color: #ffffff; 
+    color: #0066cc; 
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 500;
+    margin: 3px 5px 3px 0;
+    border: 1px solid #dcdcdc;
+    transition: all 0.2s ease;
+  }
+
+  .skill-pill:hover {
+    background-color: #0066cc;
+    color: #ffffff;
+    border-color: #0066cc;
+    transform: translateY(-2px);
+  }
+</style>
+
+:::::::::::::: grid
+:::: {.g-col-12 .g-col-md-4}
+![](stats_photo.png){width="100%" style="border-radius: 10px;"}
+
+::: {style="text-align: center;"}
+### Kyle He
+
+<p style="color: #666; margin-bottom: 5px;">
+
+Statistics & Data Science<br> University of California, Los Angeles
+
+</p>
+
+<a href="mailto:kylehe1107@ucla.edu" target="_blank" style="font-size: 1.5rem; color: #0066cc; margin: 0 5px;"><i class="bi bi-envelope"></i></a> <a href="https://www.linkedin.com/in/kyle-he-7254b5240" target="_blank" style="font-size: 1.5rem; color: #0066cc; margin: 0 5px;"><i class="bi bi-linkedin"></i></a> <a href="https://github.com/kylehe1107-create" target="_blank" style="font-size: 1.5rem; color: #0066cc; margin: 0 5px;"><i class="bi bi-github"></i></a>
+
+<p style="color: #666; font-style: italic; margin-top: 15px;">
+
+I am always eager to meet fellow data enthusiasts, learn from others, and collaborate on interesting projects. Feel free to reach out!
+
+</p>
+
+<a href="140_resume.pdf" target="_blank" style="display: inline-block; padding: 10px 20px; background-color: #0066cc; color: white; text-decoration: none; border-radius: 20px; margin-top: 15px; font-weight: bold; transition: opacity 0.2s ease;" onmouseover="this.style.opacity=0.8" onmouseout="this.style.opacity=1">📄 Resume</a>
+:::
+::::
+
+::::::::::: {.g-col-12 .g-col-md-8}
+## About me {#about}
+
+::: content-pill
+Hello! I'm Kyle and I’m from San Jose, CA, and I’m currently in my final year at the University of California, Los Angeles, majoring in Statistics & Data Science with a minor in Data Science Engineering. I plan to pursue a Master’s in Data Science and am particularly interested in data engineering and applied data science, especially working with large datasets and building systems that support data analysis.
+:::
+
+## Education {#education}
+
+::: content-pill
+-   **University of California, Los Angeles** \| B.S. Statistics & Data Science (Expected Spring 2026)
+    -   *Minor in Data Science Engineering*
+-   **Relevant Coursework:** Data Science, Data Mining, Database Management Systems,\
+    Data Analysis & Regression, Data Structures & Algorithms, Machine Learning, Probability, Linear Algebra, Statistical Consulting
+:::
+
+## Experience {#experience}
+
+::: content-pill
+**Barber Lab \@ UCLA** \| Undergraduate Researcher
+
+-   Built a data pipeline to clean and process 2M+ rows of PurpleAir PM2.5 data.
+-   Combined air quality, wildfire, and geographic datasets to support smoke exposure analysis.
+-   Produced daily zip-code-level PM2.5 estimates using geospatial modeling techniques.
+:::
+
+::: content-pill
+**Outamation** \| AI Engineering Extern
+
+-   Developed a RAG pipeline using LlamaIndex and FAISS for semantic PDF search.
+-   Parsed financial documents into structured JSON using PyMuPDF and regex-based extraction.
+-   Created a Gradio interface for document upload and interactive querying.
+:::
+
+::: content-pill
+**National Student Data Corps** \| Data Science Intern
+
+-   Built Python-based models to analyze factors affecting virtual creature acquisition rates.
+-   Cleaned and explored 700+ records to identify patterns in gameplay statistics.
+-   Evaluated model performance using metrics such as R-squared and MSE.
+:::
+
+::: content-pill
+**De Anza College** \| Teaching Assistant - Python Programming
+
+-   Supported students with Python concepts including loops, functions, and data structures.
+-   Helped debug assignments and explained problem-solving strategies during lab sessions.
+-   Assisted in improving course materials based on student questions and feedback.
+:::
+
+::: content-pill
+**County of Santa Clara Registrar of Voters** \| Data Entry Intern
+
+-   Processed voter registration records and checked entries for completeness and accuracy.
+-   Used Excel to identify duplicate records and correct data inconsistencies.
+-   Helped organize election materials and digitize administrative documents.
+:::
+
+## Technical Skills {#skills}
+
+::: content-pill
+-   **Languages:** [Python]{.skill-pill} [SQL]{.skill-pill} [R]{.skill-pill} [C/C++]{.skill-pill} [JavaScript]{.skill-pill} [HTML]{.skill-pill}
+
+-   **Technologies:** [Pandas]{.skill-pill} [Scikit-Learn]{.skill-pill} [NumPy]{.skill-pill} [Statsmodels]{.skill-pill} [Seaborn]{.skill-pill} [Matplotlib]{.skill-pill} [OpenCV]{.skill-pill} [TensorFlow]{.skill-pill} [PyTorch]{.skill-pill} [XGBoost]{.skill-pill} [LightGBM]{.skill-pill} [Plotly]{.skill-pill} [Dash]{.skill-pill} [Streamlit]{.skill-pill} [GeoPandas]{.skill-pill} [Dask]{.skill-pill} [Polars]{.skill-pill} [LlamaIndex]{.skill-pill} [FAISS]{.skill-pill}
+
+-   **Tools:** [Tableau]{.skill-pill} [Power BI]{.skill-pill} [Excel]{.skill-pill} [Google Sheets]{.skill-pill} [Jupyter]{.skill-pill} [Git]{.skill-pill} [APIs]{.skill-pill} [Docker]{.skill-pill} [Linux]{.skill-pill} [VS Code]{.skill-pill} [GitHub Actions]{.skill-pill} [PostgreSQL]{.skill-pill} [AWS]{.skill-pill}
+:::
+:::::::::::
+::::::::::::::

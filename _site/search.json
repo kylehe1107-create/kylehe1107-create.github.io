@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "",
+    "section": "",
+    "text": "Statistics & Data Science University of California, Los Angeles\n\n  \n\nI am always eager to meet fellow data enthusiasts, learn from others, and collaborate on interesting projects. Feel free to reach out!\n\n📄 Resume\n\n\n\n\n\n\nHello! I’m Kyle and I’m from San Jose, CA, and I’m currently in my final year at the University of California, Los Angeles, majoring in Statistics & Data Science with a minor in Data Science Engineering. I plan to pursue a Master’s in Data Science and am particularly interested in data engineering and applied data science, especially working with large datasets and building systems that support data analysis.\n\n\n\n\n\n\nUniversity of California, Los Angeles | B.S. Statistics & Data Science (Expected Spring 2026)\n\nMinor in Data Science Engineering\n\nRelevant Coursework: Data Science, Data Mining, Database Management Systems,\nData Analysis & Regression, Data Structures & Algorithms, Machine Learning, Probability, Linear Algebra, Statistical Consulting\n\n\n\n\n\n\nBarber Lab @ UCLA | Undergraduate Researcher\n\nBuilt a data pipeline to clean and process 2M+ rows of PurpleAir PM2.5 data.\nCombined air quality, wildfire, and geographic datasets to support smoke exposure analysis.\nProduced daily zip-code-level PM2.5 estimates using geospatial modeling techniques.\n\n\n\nOutamation | AI Engineering Extern\n\nDeveloped a RAG pipeline using LlamaIndex and FAISS for semantic PDF search.\nParsed financial documents into structured JSON using PyMuPDF and regex-based extraction.\nCreated a Gradio interface for document upload and interactive querying.\n\n\n\nNational Student Data Corps | Data Science Intern\n\nBuilt Python-based models to analyze factors affecting virtual creature acquisition rates.\nCleaned and explored 700+ records to identify patterns in gameplay statistics.\nEvaluated model performance using metrics such as R-squared and MSE.\n\n\n\nDe Anza College | Teaching Assistant - Python Programming\n\nSupported students with Python concepts including loops, functions, and data structures.\nHelped debug assignments and explained problem-solving strategies during lab sessions.\nAssisted in improving course materials based on student questions and feedback.\n\n\n\nCounty of Santa Clara Registrar of Voters | Data Entry Intern\n\nProcessed voter registration records and checked entries for completeness and accuracy.\nUsed Excel to identify duplicate records and correct data inconsistencies.\nHelped organize election materials and digitize administrative documents.\n\n\n\n\n\n\n\nLanguages: Python SQL R C/C++ JavaScript HTML\nTechnologies: Pandas Scikit-Learn NumPy Statsmodels Seaborn Matplotlib OpenCV TensorFlow PyTorch XGBoost LightGBM Plotly Dash Streamlit GeoPandas Dask Polars LlamaIndex FAISS\nTools: Tableau Power BI Excel Google Sheets Jupyter Git APIs Docker Linux VS Code GitHub Actions PostgreSQL AWS"
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "",
+    "section": "",
+    "text": "Hello! I’m Kyle and I’m from San Jose, CA, and I’m currently in my final year at the University of California, Los Angeles, majoring in Statistics & Data Science with a minor in Data Science Engineering. I plan to pursue a Master’s in Data Science and am particularly interested in data engineering and applied data science, especially working with large datasets and building systems that support data analysis."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "",
+    "section": "",
+    "text": "University of California, Los Angeles | B.S. Statistics & Data Science (Expected Spring 2026)\n\nMinor in Data Science Engineering\n\nRelevant Coursework: Data Science, Data Mining, Database Management Systems,\nData Analysis & Regression, Data Structures & Algorithms, Machine Learning, Probability, Linear Algebra, Statistical Consulting"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "",
+    "section": "",
+    "text": "Barber Lab @ UCLA | Undergraduate Researcher\n\nBuilt a data pipeline to clean and process 2M+ rows of PurpleAir PM2.5 data.\nCombined air quality, wildfire, and geographic datasets to support smoke exposure analysis.\nProduced daily zip-code-level PM2.5 estimates using geospatial modeling techniques.\n\n\n\nOutamation | AI Engineering Extern\n\nDeveloped a RAG pipeline using LlamaIndex and FAISS for semantic PDF search.\nParsed financial documents into structured JSON using PyMuPDF and regex-based extraction.\nCreated a Gradio interface for document upload and interactive querying.\n\n\n\nNational Student Data Corps | Data Science Intern\n\nBuilt Python-based models to analyze factors affecting virtual creature acquisition rates.\nCleaned and explored 700+ records to identify patterns in gameplay statistics.\nEvaluated model performance using metrics such as R-squared and MSE.\n\n\n\nDe Anza College | Teaching Assistant - Python Programming\n\nSupported students with Python concepts including loops, functions, and data structures.\nHelped debug assignments and explained problem-solving strategies during lab sessions.\nAssisted in improving course materials based on student questions and feedback.\n\n\n\nCounty of Santa Clara Registrar of Voters | Data Entry Intern\n\nProcessed voter registration records and checked entries for completeness and accuracy.\nUsed Excel to identify duplicate records and correct data inconsistencies.\nHelped organize election materials and digitize administrative documents."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "",
+    "section": "",
+    "text": "Languages: Python SQL R C/C++ JavaScript HTML\nTechnologies: Pandas Scikit-Learn NumPy Statsmodels Seaborn Matplotlib OpenCV TensorFlow PyTorch XGBoost LightGBM Plotly Dash Streamlit GeoPandas Dask Polars LlamaIndex FAISS\nTools: Tableau Power BI Excel Google Sheets Jupyter Git APIs Docker Linux VS Code GitHub Actions PostgreSQL AWS"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Welcome to my portfolio! Here are a few selected projects where I applied data analysis, machine learning, and visualization to turn real-world datasets into actionable insights.\n\n\n\n\nPenguin Classification\n\n\nTools: Python, Scikit-learn, Pandas, Seaborn, Matplotlib\n\n\nDeveloped machine learning models to classify penguin species using the Palmer Penguins dataset. Performed data cleaning, exploratory analysis, and feature selection to identify key predictors such as culmen length and flipper length.\n\nView Project →\n\n\n\n\n\nTwitter Sentiment Analysis\n\n\nTools: R, VADER Sentiment Analysis, TF-IDF, UMAP, DBSCAN, Logistic Regression\n\n\nExplored presidential tweet activity using sentiment and engagement analysis, tracking posting behavior, retweet patterns, and sentiment shifts over time to understand communication trends around major events.\n\nView Project →\n\n\n\n\n\nSkin Cancer Prediction\n\n\nTools: R, Logistic Regression, PLSR, Elastic Net, Feature Engineering, Ensemble Modeling\n\n\nBuilt a machine learning model to predict skin cancer outcomes from structured data, applying preprocessing, feature analysis, and model evaluation to identify meaningful patterns and improve predictive performance.\n\nView Project →\n\n\n\n\n\nAlcohol Cognitive Impact\n\n\nTools: R, ANOVA, Tukey’s HSD, RCBD\n\n\nInvestigated the relationship between alcohol consumption and cognitive performance using structured test data, analyzing trends across variables to better understand how alcohol use may be associated with changes in cognitive outcomes.\n\nView Project →\n\n\n\n\n\nRainfall Prediction\n\n\nTools: Python, NumPy, Matplotlib, Scikit-learn\n\n\nBuilt predictive models using weather data to classify whether rainfall would occur, combining preprocessing, feature selection, and model comparison to evaluate which approaches were most effective for forecasting rain-related patterns.\n\nView Project →\n\n\n\n\n\nAirbnb Analysis\n\n\nTools: Python, Pandas, NumPy, Matplotlib, Scikit-learn\n\n\nAnalyzed Airbnb listing data to examine pricing behavior, neighborhood-level variation, and listing characteristics, using exploratory analysis and modeling techniques to uncover the factors that most strongly influenced price and availability.\n\nView Project →\n\n\n\n\n ← Back to Home"
+  }
+]

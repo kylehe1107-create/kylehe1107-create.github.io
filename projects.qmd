@@ -1,0 +1,88 @@
+---
+title: "Projects"
+---
+
+<style>
+  .project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e0e0e0; 
+    border-top: 4px solid #0066cc;
+    padding: 25px; 
+    border-radius: 10px; 
+    height: 100%; 
+    text-align: left; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    background-color: white;
+  }
+
+  .project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+  }
+</style>
+
+Welcome to my portfolio! Here are a few selected projects where I applied data analysis, machine learning, and visualization to turn real-world datasets into actionable insights.
+
+::: {.grid style="margin-top: 30px;"}
+
+::: {.g-col-12 .g-col-md-4}
+<div class="project-card">
+  <h4 style="margin-top: 0; color: #333;">Penguin Classification</h4>
+  <p style="font-size: 0.85em; color: #888; margin-bottom: 10px;"><strong>Tools:</strong> Python, Scikit-learn, Pandas, Seaborn, Matplotlib</p>
+  <p style="color: #555; font-size: 0.95em;">Developed machine learning models to classify penguin species using the Palmer Penguins dataset. Performed data cleaning, exploratory analysis, and feature selection to identify key predictors such as culmen length and flipper length.</p>
+  <a href="https://github.com/kylehe1107-create/penguin-classification" target="_blank" style="text-decoration: none; font-weight: bold; color: #0066cc; border-bottom: 2px solid #0066cc; padding-bottom: 2px;">View Project &rarr;</a>
+</div>
+:::
+
+::: {.g-col-12 .g-col-md-4}
+<div class="project-card">
+  <h4 style="margin-top: 0; color: #333;">Twitter Sentiment Analysis</h4>
+  <p style="font-size: 0.85em; color: #888; margin-bottom: 10px;"><strong>Tools:</strong> R, VADER Sentiment Analysis, TF-IDF, UMAP, DBSCAN, Logistic Regression</p>
+  <p style="color: #555; font-size: 0.95em;">Explored presidential tweet activity using sentiment and engagement analysis, tracking posting behavior, retweet patterns, and sentiment shifts over time to understand communication trends around major events.</p>
+  <a href="https://github.com/kylehe1107-create/twitter-sentiment-analysis" target="_blank" style="text-decoration: none; font-weight: bold; color: #0066cc; border-bottom: 2px solid #0066cc; padding-bottom: 2px;">View Project &rarr;</a>
+</div>
+:::
+
+::: {.g-col-12 .g-col-md-4}
+<div class="project-card">
+  <h4 style="margin-top: 0; color: #333;">Skin Cancer Prediction</h4>
+  <p style="font-size: 0.85em; color: #888; margin-bottom: 10px;"><strong>Tools:</strong> R, Logistic Regression, PLSR, Elastic Net, Feature Engineering, Ensemble Modeling</p>
+  <p style="color: #555; font-size: 0.95em;">Built a machine learning model to predict skin cancer outcomes from structured data, applying preprocessing, feature analysis, and model evaluation to identify meaningful patterns and improve predictive performance.</p>
+  <a href="https://github.com/kylehe1107-create/Skin-Cancer-Prediction/tree/main" target="_blank" style="text-decoration: none; font-weight: bold; color: #0066cc; border-bottom: 2px solid #0066cc; padding-bottom: 2px;">View Project &rarr;</a>
+</div>
+:::
+
+::: {.g-col-12 .g-col-md-4}
+<div class="project-card">
+  <h4 style="margin-top: 0; color: #333;">Alcohol Cognitive Impact</h4>
+  <p style="font-size: 0.85em; color: #888; margin-bottom: 10px;"><strong>Tools:</strong> R, ANOVA, Tukey’s HSD, RCBD</p>
+  <p style="color: #555; font-size: 0.95em;">Investigated the relationship between alcohol consumption and cognitive performance using structured test data, analyzing trends across variables to better understand how alcohol use may be associated with changes in cognitive outcomes.</p>
+  <a href="https://github.com/kylehe1107-create/alcohol-cognitive-impact" target="_blank" style="text-decoration: none; font-weight: bold; color: #0066cc; border-bottom: 2px solid #0066cc; padding-bottom: 2px;">View Project &rarr;</a>
+</div>
+:::
+
+::: {.g-col-12 .g-col-md-4}
+<div class="project-card">
+  <h4 style="margin-top: 0; color: #333;">Rainfall Prediction</h4>
+  <p style="font-size: 0.85em; color: #888; margin-bottom: 10px;"><strong>Tools:</strong> Python, NumPy, Matplotlib, Scikit-learn</p>
+  <p style="color: #555; font-size: 0.95em;">Built predictive models using weather data to classify whether rainfall would occur, combining preprocessing, feature selection, and model comparison to evaluate which approaches were most effective for forecasting rain-related patterns.</p>
+  <a href="https://github.com/kylehe1107-create/rainfall-prediction" target="_blank" style="text-decoration: none; font-weight: bold; color: #0066cc; border-bottom: 2px solid #0066cc; padding-bottom: 2px;">View Project &rarr;</a>
+</div>
+:::
+
+::: {.g-col-12 .g-col-md-4}
+<div class="project-card">
+  <h4 style="margin-top: 0; color: #333;">Airbnb Analysis</h4>
+  <p style="font-size: 0.85em; color: #888; margin-bottom: 10px;"><strong>Tools:</strong> Python, Pandas, NumPy, Matplotlib, Scikit-learn</p>
+  <p style="color: #555; font-size: 0.95em;">Analyzed Airbnb listing data to examine pricing behavior, neighborhood-level variation, and listing characteristics, using exploratory analysis and modeling techniques to uncover the factors that most strongly influenced price and availability.</p>
+  <a href="https://github.com/kylehe1107-create/airbnb-analysis" target="_blank" style="text-decoration: none; font-weight: bold; color: #0066cc; border-bottom: 2px solid #0066cc; padding-bottom: 2px;">View Project &rarr;</a>
+</div>
+:::
+
+:::
+
+<div style="text-align: center; margin-top: 60px; margin-bottom: 40px;">
+  <a href="index.html" style="display: inline-block; padding: 12px 30px; background-color: #0066cc; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; transition: background-color 0.3s ease;">
+    &larr; Back to Home
+  </a>
+</div>
